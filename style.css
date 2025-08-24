@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    position: relative;
+    background-color: white;
+    width: 100% ;
+    margin: 50px;
+    max-width: 1000px;
+    min-height: 1000px;
+}
+.right_side{
+    position: relative;
+    background: white;
+    padding: 40px;
+}
+.car-pro{
+    color: aqua;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.car-exp{
+    display: flex;
+    justify-content: space-between;
+}
+.car-exp h4{
+    opacity: .5;
+}
+.cont{
+    margin-top: 20px;
+}
+.para{
+    margin-top: 10px;
+}
+.car-pro i{
+    margin-right: 10px;
+}
+.skills {
+    margin-bottom: 40px;
+}
+.skill-item {
+    margin-bottom: 20px;
+}
+.skill-name {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #e8e8e8;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 100%);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+
+
+.left_side{
+    position: relative;
+    background: #0f1ea3;
+    padding: 40px;
+}
+.profileText{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.2); /* Dark overlay */
+    padding: 30px 20px; /* Add padding around the profile section */
+    margin: -40px -40px 0 -40px; /* Extend to edges of left_side */
+    border-radius: 0 0 20px 20px;
+}
+.profileText h2{
+    margin-top: 10px;
+    font-weight: 600;
+}
+span{
+    opacity: 0.5;
+    font-weight: 300;
+}
+.imgBx{
+    align-content: center;
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 0 auto 20px auto;
+    
+}
+.imgBx img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.contactInfo{
+    color: white;
+    margin-top: 50px;
+}
+.contactInfo i{
+    margin-right: 20px;
+    color: white;
+    margin-bottom: 10px ;
+    
+}
+.edu{
+    margin-top: 50px;
+    color: white;
+    font-weight: 500;
+}
+.edu h3{
+    font-weight: 500;
+}
+.heading{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.heading h4{
+    margin-top: 10px;
+    font-weight: 300;
+}
+.heading h5{
+    opacity: .5;
+    margin-top: 5px;
+}
+.lang{
+    color: white;
+    margin-top: 50px;
+}
+.lang h3{
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.lang h5{
+    opacity: .5;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
